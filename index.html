@@ -1726,41 +1726,41 @@
               </div>
             </div>
           </article>
-          <article class="case-card case-card-clickable" id="casePosterCard" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open Case File No. 002 Poster gallery">
+          <article class="case-card case-card-clickable" id="casePosterCard" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open Case File No. 002 Graphics gallery">
             <div class="case-card-header">
               <span class="case-file-no">Case File No. 002</span>
               <span class="case-pop-hint">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
-                <span>View Posters</span>
+                <span>View Graphics</span>
               </span>
             </div>
-            <span class="case-tag">Poster</span>
-            <h3>Poster</h3>
+            <span class="case-tag">Graphics</span>
+            <h3>Graphics</h3>
             <p>Full poster and promo set for events and campaigns — invite design, countdown content and scroll-stopping visual creatives.</p>
             <div class="case-thumb-container">
               <div class="case-thumb-wrapper case-poster-grid">
                 <div class="case-poster-tile" data-poster-index="0">
-                  <img src="poster-ferrari-296-gtb.jpg" alt="Ferrari 296 GTB poster" loading="lazy">
+                  <img src="poster-ferrari-296-gtb.jpg" alt="Ferrari 296 GTB graphic" loading="lazy">
                 </div>
                 <div class="case-poster-tile" data-poster-index="1">
-                  <img src="poster-born-to-ride.jpg" alt="Born To Ride poster" loading="lazy">
+                  <img src="poster-born-to-ride.jpg" alt="Born To Ride graphic" loading="lazy">
                 </div>
                 <div class="case-thumb-overlay">
                   <div class="case-thumb-btn">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
-                    <span>View 2 Posters</span>
+                    <span>View 2 Graphics</span>
                   </div>
                 </div>
                 <div class="case-duration-pill">
-                  <span>2 Posters</span>
+                  <span>2 Graphics</span>
                 </div>
               </div>
               <div class="case-file-meta">
                 <span class="case-file-badge">
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
-                  2 posters attached
+                  2 graphics attached
                 </span>
-                <span class="case-file-action">View full posters &rarr;</span>
+                <span class="case-file-action">View full graphics &rarr;</span>
               </div>
             </div>
           </article>
@@ -1916,8 +1916,8 @@
       <div class="case-modal-header">
         <div class="case-modal-info">
           <span class="case-file-no">Case File No. 002</span>
-          <span class="case-tag">Poster</span>
-          <h3 id="modalPosterTitle" class="case-modal-title">Poster &mdash; Ferrari 296 GTB</h3>
+          <span class="case-tag">Graphics</span>
+          <h3 id="modalPosterTitle" class="case-modal-title">Graphics &mdash; Ferrari 296 GTB</h3>
         </div>
         <div class="case-modal-actions">
           <a id="modalPosterOpenLink" href="poster-ferrari-296-gtb.jpg" target="_blank" rel="noopener" class="case-modal-btn" title="Open full poster in new tab">
@@ -1950,7 +1950,7 @@
         </div>
       </div>
       <div class="case-modal-footer">
-        <span id="modalPosterMeta" class="case-modal-meta">Poster 1 of 2 &bull; poster-ferrari-296-gtb.jpg &bull; Use &larr; / &rarr; or press <kbd>ESC</kbd> to close</span>
+        <span id="modalPosterMeta" class="case-modal-meta">Graphic 1 of 2 &bull; poster-ferrari-296-gtb.jpg &bull; Use &larr; / &rarr; or press <kbd>ESC</kbd> to close</span>
       </div>
     </div>
   </div>
@@ -2188,10 +2188,10 @@
         const item = posters[activeIndex];
         modalImg.src = item.src;
         modalImg.alt = item.alt;
-        if (modalTitle) modalTitle.textContent = 'Poster \u2014 ' + item.title;
+        if (modalTitle) modalTitle.textContent = 'Graphics \u2014 ' + item.title;
         if (modalOpenLink) modalOpenLink.href = item.src;
         if (modalMeta) {
-          modalMeta.innerHTML = 'Poster ' + (activeIndex + 1) + ' of ' + posters.length + ' &bull; ' + item.src + ' &bull; Use &larr; / &rarr; or press <kbd>ESC</kbd> to close';
+          modalMeta.innerHTML = 'Graphic ' + (activeIndex + 1) + ' of ' + posters.length + ' &bull; ' + item.src + ' &bull; Use &larr; / &rarr; or press <kbd>ESC</kbd> to close';
         }
         thumbButtons.forEach(function (btn, idx) {
           btn.classList.toggle('is-active', idx === activeIndex);
